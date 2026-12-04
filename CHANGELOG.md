@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.9 (XXXX-XX-XX)
+------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.8...2.0.9](https://github.com/flarum-lang/turkish/compare/2.0.8...2.0.9).
+
+
 2.0.8 (2026-11-24)
 ------------------
 
