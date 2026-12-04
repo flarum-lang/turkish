@@ -53,6 +53,8 @@ validation:
   exists: 'Seçilen :attribute geçersiz.'
   extensions: ':attribute alanı şu uzantılardan birine sahip olmalıdır: :values.'
   file: ':attribute alanı bir dosya olmalıdır.'
+  file_too_large: ':attribute çok büyük.'
+  file_upload_failed: ':attribute yüklenemedi.'
   filled: ':attribute dosya olmalıdır.'
   gt:
     array: ':attribute alanı :value öğeden fazla olmalıdır.'
