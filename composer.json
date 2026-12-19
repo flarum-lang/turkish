@@ -35,7 +35,7 @@
 			"title": "Turkish",
 			"category": "language",
 			"icon": {
-				"image": "core.svg",
+				"image": "icon.svg",
 				"backgroundColor": "#ffffff",
 				"backgroundSize": "cover",
 				"backgroundPosition": "center"
