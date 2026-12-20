@@ -10,6 +10,7 @@ CHANGELOG
 * [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
 * [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
 * [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+* [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
 
 
 All changes: [2.0.9...2.0.10](https://github.com/flarum-lang/turkish/compare/2.0.9...2.0.10).
