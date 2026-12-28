@@ -89,7 +89,7 @@ core:
           default: 'Varsayılan veritabanı araması'
         driver_text: 'Bu model için kullanılacak arama sürücüsünü seçin.'
         no_other_drivers: 'Henüz kullanılabilir arama sürücüsü yok. Yapılandırabilmek için bir arama sürücüsü uzantısı yükleyin.'
-        section_label: 'Arama Sürücüleri'
+        section_label: Arama
       title: Gelişmiş
     announcements:
       about: 'discuss.flarum.org adresindeki resmi Flarum topluluğundan çekilen en son haberler ve duyurular.'
