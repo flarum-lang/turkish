@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+2.0.11 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (71% complete)
+
+
+All changes: [2.0.10...2.0.11](https://github.com/flarum-lang/turkish/compare/2.0.10...2.0.11).
+
+
 2.0.10 (2026-12-23)
 -------------------
 
