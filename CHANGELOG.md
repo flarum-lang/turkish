@@ -2,6 +2,24 @@ CHANGELOG
 =========
 
 
+2.0.11 (XXXX-XX-XX)
+-------------------
+
+**General changes**:
+
+* Updated Flarum core translations (1 changed).
+
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (100% complete)
+
+
+All changes: [2.0.10...2.0.11](https://github.com/flarum-lang/turkish/compare/2.0.10...2.0.11).
+
+
 2.0.10 (2026-12-23)
 -------------------
 
