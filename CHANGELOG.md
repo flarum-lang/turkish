@@ -12,6 +12,8 @@ CHANGELOG
 
 **Added support for new extensions**:
 
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
 * [`kbexit/shoutbox`](https://linkrobins.com/KBExit/flarum-shoutbox.git) (100% complete)
 
 
